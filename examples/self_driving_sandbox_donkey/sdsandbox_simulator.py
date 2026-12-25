@@ -560,15 +560,6 @@ class SDSandboxSimulator(PerturbationSimulator):
         except Exception as e:
             # close the simulator
             self.tear_down()
-            del (
-                pos_list,
-                xte_list,
-                speed_list,
-                actions_list,
-                obs,
-                perturbed_image,
-                actions,
-            )
             # throw the exception
             raise e
 
